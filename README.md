@@ -1,3 +1,6 @@
+<img width="1881" height="836" alt="Driver drowsiness detection hardware setup" src="https://github.com/user-attachments/assets/28b2cdc1-a399-4551-8199-82b14de73b5b" />
+
+
 # Driver Drowsiness Detection System
 
 A real-time driver drowsiness detection system using Python and OpenCV. This project detects driver fatigue by monitoring eye closure patterns and alerts the driver when drowsiness is detected.
